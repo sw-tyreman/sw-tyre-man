@@ -32,20 +32,21 @@
   }
   </script>
 
-  <!-- Local Business Schema for Local Pack & SEO (Includes info@ email) -->
+  <!-- Local Business & AEO Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AutoRepair",
     "name": "Tyre Nation",
     "legalName": "TyreNation LTD",
+    "identifier": "17494520",
     "image": "https://tyre-nation.com/hero.webp",
     "url": "https://tyre-nation.com/",
-    "telephone": "+447123456789",
+    "telephone": "+447576487988",
     "email": "info@tyre-nation.com",
     "priceRange": "££",
-    "description": "Emergency mobile tyre fitting Bristol, Bath, Newport & Cardiff. 24/7 roadside puncture repair and emergency callouts.",
-    "keywords": "tyre Bristol, emergency tyre Bristol, mobile tyre fitting Bristol, Tyre Nation Bristol, 24/7 mobile tyre repair, motorway tyre replacement",
+    "description": "Emergency mobile tyre fitting across Bristol, Bath, Newport, Cardiff, M4 and M5. 24/7 roadside puncture repair and rapid mobile tyre replacement with 30-60 minute arrival times.",
+    "keywords": "mobile tyre fitting Bristol, emergency tyre Bristol, 24/7 mobile tyres Bath, mobile tyre fitting Cardiff, mobile tyre fitting Newport, motorway tyre replacement M4 M5",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -63,7 +64,86 @@
       { "@type": "City", "name": "Newport" },
       { "@type": "City", "name": "Swindon" },
       { "@type": "City", "name": "Gloucester" },
-      { "@type": "City", "name": "Weston-super-Mare" }
+      { "@type": "City", "name": "Weston-super-Mare" },
+      { "@type": "AdministrativeArea", "name": "South West England" },
+      { "@type": "AdministrativeArea", "name": "South Wales" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "24/7 Mobile Tyre Fitting Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "24/7 Emergency Roadside Tyre Replacement"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Home & Workplace Mobile Tyre Fitting"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "On-Site Puncture Repair & Wheel Balancing"
+          }
+        }
+      ]
+    }
+  }
+  </script>
+
+  <!-- FAQ Schema for AI / Answer Engine Optimization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How fast can Tyre Nation reach me for an emergency call-out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our average roadside response time across South West England and South Wales is 30 to 60 minutes, with a 47-minute average over the last 30 days."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you operate 24/7 including nights, weekends, and bank holidays?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Tyre Nation dispatches mobile fitting vans 24 hours a day, 7 days a week, 365 days a year—including bank holidays and overnight motorway call-outs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which areas and motorways do you cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We cover Bristol, Bath, Cardiff, Newport, Swindon, Gloucester, Weston-super-Mare, the M4 and M5 corridors, the Severn Bridges, and surrounding towns."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What tyre sizes and brands do you carry on the van?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We carry budget, mid-range, and premium tyres (including Michelin, Continental, Pirelli, Bridgestone, and Goodyear) across wheel sizes from 13-inch to 22-inch."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I pay at the roadside?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All Tyre Nation vans carry mobile card terminals for instant contactless and chip-and-PIN payments on-site once your tyre is fitted and balanced."
+        }
+      }
     ]
   }
   </script>
@@ -125,6 +205,9 @@
     input[type="date"]::-webkit-calendar-picker-indicator {
       display: none;
     }
+    details summary::-webkit-details-marker {
+      display: none;
+    }
   </style>
 </head>
 <body class="bg-charcoal text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-signal selection:text-white">
@@ -143,7 +226,7 @@
           <span class="text-muted">Available across South West England &amp; South Wales</span>
         </div>
         <a href="tel:07576487988" class="flex items-center gap-2 font-bold text-signal hover:text-signal-bright transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-call w-4 h-4"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
           07576 487988
         </a>
       </div>
@@ -160,7 +243,7 @@
         </div>
         <div>
           <a href="tel:07576487988" class="inline-flex items-center gap-1.5 sm:gap-2 rounded-lg bg-signal px-3.5 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-extrabold text-white transition-all hover:scale-105 active:scale-95 signal-glow whitespace-nowrap">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-call w-4 h-4 shrink-0"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 shrink-0"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
             <span class="sm:hidden">Call Now</span>
             <span class="hidden sm:inline">Call Dispatch</span>
           </a>
@@ -179,7 +262,7 @@
       <div class="relative mx-auto max-w-7xl px-4 sm:px-6 w-full">
         <div class="max-w-3xl">
           <div class="inline-flex items-center gap-2 rounded-full border border-signal/50 bg-signal/15 px-3 py-1 text-xs font-semibold text-signal-bright mb-5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
             24/7 EMERGENCY MOBILE TYRE FITTING
           </div>
           <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-white drop-shadow-md">
@@ -191,7 +274,7 @@
 
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 w-full">
             <a href="tel:07576487988" class="inline-flex items-center justify-center gap-2 rounded-xl bg-signal px-5 py-3.5 text-sm sm:text-base font-extrabold text-white text-center transition-all hover:scale-[1.02] active:scale-95 signal-glow">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-4 h-4 shrink-0"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 shrink-0"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
               <span>Call Tyre Nation: 07576 487988</span>
             </a>
             <a href="#dispatch" class="inline-flex items-center justify-center rounded-xl border-2 border-signal-bright bg-signal/15 px-5 py-3.5 text-sm sm:text-base font-bold text-signal-bright text-center hover:bg-signal/25 transition-colors">
@@ -202,19 +285,19 @@
           <!-- Trust Badges -->
           <div class="mt-8 sm:mt-9 flex flex-wrap gap-2.5">
             <div class="inline-flex items-center gap-2 rounded-full border border-bordercol bg-card/90 backdrop-blur-sm px-3.5 py-1.5 text-xs sm:text-sm font-medium text-slate-200">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
               30–60 Min Response
             </div>
             <div class="inline-flex items-center gap-2 rounded-full border border-bordercol bg-card/90 backdrop-blur-sm px-3.5 py-1.5 text-xs sm:text-sm font-medium text-slate-200">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
               Covering South West England &amp; South Wales
             </div>
             <div class="inline-flex items-center gap-2 rounded-full border border-bordercol bg-card/90 backdrop-blur-sm px-3.5 py-1.5 text-xs sm:text-sm font-medium text-slate-200">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench w-4 h-4 text-signal-bright shrink-0"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
               All Tyre Sizes &amp; Brands
             </div>
             <div class="inline-flex items-center gap-2 rounded-full border border-bordercol bg-card/90 backdrop-blur-sm px-3.5 py-1.5 text-xs sm:text-sm font-medium text-slate-200">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card w-4 h-4 text-signal-bright shrink-0"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line><path d="M6 14h2"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line><path d="M6 14h2"></path></svg>
               Card Payments Roadside
             </div>
           </div>
@@ -227,7 +310,7 @@
       <div class="mx-auto max-w-7xl px-4 sm:px-6 py-8 sm:py-10 grid grid-cols-1 sm:grid-cols-3 gap-6">
         <div class="flex items-center gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-signal/15 text-signal-bright">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer w-6 h-6"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg>
           </div>
           <div>
             <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">47<span class="text-signal-bright text-lg ml-1">min</span></div>
@@ -236,7 +319,7 @@
         </div>
         <div class="flex items-center gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-signal/15 text-signal-bright">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-4 w-6 h-6"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
           </div>
           <div>
             <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">24/7</div>
@@ -245,7 +328,7 @@
         </div>
         <div class="flex items-center gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-signal/15 text-signal-bright">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star w-6 h-6 fill-current"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 fill-current"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>
           </div>
           <div>
             <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">5★</div>
@@ -268,7 +351,7 @@
           <div class="group relative rounded-2xl border border-bordercol bg-card p-7 transition-all hover:border-signal/50 hover:-translate-y-1 overflow-hidden flex flex-col justify-between">
             <div>
               <div class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-signal/15 text-signal-bright transition-colors group-hover:bg-signal group-hover:text-white">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench w-6 h-6"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
               </div>
               <h3 class="mt-5 font-display text-xl font-bold text-white">Emergency Roadside Assistance</h3>
               <p class="mt-2.5 text-sm text-muted leading-relaxed">Motorway and A-road rapid call-outs. We reach you fast when you're stranded roadside.</p>
@@ -278,7 +361,7 @@
           <div class="group relative rounded-2xl border border-bordercol bg-card p-7 transition-all hover:border-signal/50 hover:-translate-y-1 overflow-hidden flex flex-col justify-between">
             <div>
               <div class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-signal/15 text-signal-bright transition-colors group-hover:bg-signal group-hover:text-white">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-home w-6 h-6"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
               </div>
               <h3 class="mt-5 font-display text-xl font-bold text-white">Home &amp; Workplace Fitting</h3>
               <p class="mt-2.5 text-sm text-muted leading-relaxed">Pre-booked or same-day convenience — new tyres fitted on your driveway or at work.</p>
@@ -288,7 +371,7 @@
           <div class="group relative rounded-2xl border border-bordercol bg-card p-7 transition-all hover:border-signal/50 hover:-translate-y-1 overflow-hidden flex flex-col justify-between">
             <div>
               <div class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-signal/15 text-signal-bright transition-colors group-hover:bg-signal group-hover:text-white">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gauge w-6 h-6"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
               </div>
               <h3 class="mt-5 font-display text-xl font-bold text-white">Puncture Repair &amp; Safety Checks</h3>
               <p class="mt-2.5 text-sm text-muted leading-relaxed">Safe on-site repair where possible, plus full pressure, valves, and wheel balancing checks.</p>
@@ -308,17 +391,17 @@
             <p class="mt-3 text-muted leading-relaxed">Fast emergency response across primary hubs and commuter routes. Wherever you are across South West England or South Wales, Tyre Nation is ready for dispatch.</p>
           </div>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Bristol</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Bath</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Newport</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Cardiff</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Swindon</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Gloucester</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Weston-super-Mare</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>M4 Corridor</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>M5 Corridor</div>
-            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Severn Bridges</div>
-            <div class="col-span-2 sm:col-span-2 flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>All Surrounding &amp; Nearby Areas</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Bristol</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Bath</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Newport</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Cardiff</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Swindon</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Gloucester</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Weston-super-Mare</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>M4 Corridor</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>M5 Corridor</div>
+            <div class="flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Severn Bridges</div>
+            <div class="col-span-2 sm:col-span-2 flex items-center gap-2 rounded-xl border border-bordercol bg-card px-4 py-3 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>All Surrounding &amp; Nearby Areas</div>
           </div>
         </div>
       </div>
@@ -337,13 +420,13 @@
             <div class="flex h-12 w-12 items-center justify-center rounded-full bg-signal text-white font-display font-extrabold text-xl signal-glow">1</div>
             <h3 class="mt-4 font-display text-xl font-bold text-white">Contact Dispatch</h3>
             <p class="mt-2 text-sm text-muted leading-relaxed">Share your location and requirements via WhatsApp, SMS, or direct call.</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right hidden md:block absolute -right-3 top-10 w-6 h-6 text-signal/60"><path d="m9 18 6-6-6-6"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden md:block absolute -right-3 top-10 w-6 h-6 text-signal/60"><path d="m9 18 6-6-6-6"></path></svg>
           </div>
           <div class="relative rounded-2xl border border-bordercol bg-card p-7">
             <div class="flex h-12 w-12 items-center justify-center rounded-full bg-signal text-white font-display font-extrabold text-xl signal-glow">2</div>
             <h3 class="mt-4 font-display text-xl font-bold text-white">Van Dispatched</h3>
             <p class="mt-2 text-sm text-muted leading-relaxed">A fully-equipped mobile tyre van arrives on the scene or at your booked appointment time.</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right hidden md:block absolute -right-3 top-10 w-6 h-6 text-signal/60"><path d="m9 18 6-6-6-6"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden md:block absolute -right-3 top-10 w-6 h-6 text-signal/60"><path d="m9 18 6-6-6-6"></path></svg>
           </div>
           <div class="relative rounded-2xl border border-bordercol bg-card p-7">
             <div class="flex h-12 w-12 items-center justify-center rounded-full bg-signal text-white font-display font-extrabold text-xl signal-glow">3</div>
@@ -367,16 +450,16 @@
           <p class="mt-3 text-muted leading-relaxed">We stock multiple tyre brands to suit every requirement—ranging from cost-effective budget tyres to leading premium manufacturers.</p>
           
           <div class="mt-6 flex flex-wrap gap-2.5">
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Budget Options</div>
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Continental</div>
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Michelin</div>
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Pirelli</div>
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Bridgestone</div>
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Goodyear</div>
-            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>All sizes 13" to 22"</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Budget Options</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Continental</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Michelin</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Pirelli</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Bridgestone</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>Goodyear</div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-bordercol bg-card px-3.5 py-2 text-sm font-semibold text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="12" r="10"></circle></svg>All sizes 13" to 22"</div>
           </div>
           <div class="mt-6 flex items-center gap-2 text-sm text-muted">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cog w-4 h-4 text-signal-bright"><path d="M11 10.27 7 3.34"></path><path d="m11 13.73-4 6.93"></path><path d="M12 22v-2"></path><path d="M12 2v2"></path><path d="M14 12h8"></path><path d="m17 20.66-1-1.73"></path><path d="m17 3.34-1 1.73"></path><path d="M2 12h2"></path><path d="m20.66 17-1.73-1"></path><path d="m20.66 7-1.73 1"></path><path d="m3.34 17 1.73-1"></path><path d="m3.34 7 1.73 1"></path><circle cx="12" cy="12" r="2"></circle><circle cx="12" cy="12" r="8"></circle></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright"><path d="M11 10.27 7 3.34"></path><path d="m11 13.73-4 6.93"></path><path d="M12 22v-2"></path><path d="M12 2v2"></path><path d="M14 12h8"></path><path d="m17 20.66-1-1.73"></path><path d="m17 3.34-1 1.73"></path><path d="M2 12h2"></path><path d="m20.66 17-1.73-1"></path><path d="m20.66 7-1.73 1"></path><path d="m3.34 17 1.73-1"></path><path d="m3.34 7 1.73 1"></path><circle cx="12" cy="12" r="2"></circle><circle cx="12" cy="12" r="8"></circle></svg>
             Wheel balancing, valves &amp; pressure checks carried out on every fit.
           </div>
         </div>
@@ -384,7 +467,7 @@
     </section>
 
     <!-- Quick Contact Form with Dual Service Mode -->
-    <section id="dispatch" class="bg-charcoal py-16 sm:py-24">
+    <section id="dispatch" class="bg-charcoal py-16 sm:py-24 border-b border-bordercol">
       <div class="mx-auto max-w-3xl px-4 sm:px-6">
         <div class="text-center">
           <div class="text-xs font-bold uppercase tracking-widest text-signal-bright font-display">Fast Booking</div>
@@ -395,11 +478,11 @@
         <!-- Mode Selector Switch -->
         <div class="mt-8 grid grid-cols-2 gap-2 p-1.5 rounded-2xl bg-slate-deep border border-bordercol max-w-md mx-auto">
           <button type="button" id="tabEmergency" onclick="switchServiceMode('emergency')" class="flex items-center justify-center gap-2 py-3 rounded-xl font-display text-xs sm:text-sm font-extrabold transition-all bg-signal text-white signal-glow cursor-pointer">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap w-4 h-4"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"></path></svg>
             <span>Emergency (24/7)</span>
           </button>
           <button type="button" id="tabPrebook" onclick="switchServiceMode('prebook')" class="flex items-center justify-center gap-2 py-3 rounded-xl font-display text-xs sm:text-sm font-bold text-slate-400 hover:text-white transition-all cursor-pointer">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar w-4 h-4"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg>
             <span>Pre-Book Service</span>
           </button>
         </div>
@@ -430,7 +513,7 @@
                   <option value="Tyre Safety &amp; Pressure Check">Tyre Safety &amp; Pressure Check</option>
                 </select>
                 <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
                 </div>
               </div>
             </div>
@@ -444,7 +527,7 @@
                   <input id="userPrebookDate" type="date" onchange="updateDateDisplay(this)" class="sr-only">
                   <div id="dateDisplayLabel" class="flex h-11 w-full items-center justify-between rounded-lg border border-bordercol bg-charcoal px-3 py-2 text-xs sm:text-sm text-slate-300 hover:border-signal transition-colors">
                     <span id="dateText" class="truncate font-medium">Select Date</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar w-4 h-4 text-signal-bright shrink-0 ml-1"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright shrink-0 ml-1"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg>
                   </div>
                 </div>
 
@@ -455,7 +538,7 @@
                     <option value="Evening (5pm-8pm)">Evening (5-8)</option>
                   </select>
                   <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-400">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down w-3.5 h-3.5"><path d="m6 9 6 6 6-6"></path></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="m6 9 6 6 6-6"></path></svg>
                   </div>
                 </div>
 
@@ -469,7 +552,7 @@
               <div class="flex items-center justify-between mb-1.5">
                 <label id="locationLabel" class="text-sm font-semibold text-slate-200">Roadside Location / Postcode</label>
                 <button type="button" onclick="toggleHelpBox('locationHelpBox')" class="cursor-pointer inline-flex items-center gap-1 text-[11px] font-bold text-signal-bright hover:text-white bg-signal/20 hover:bg-signal/30 px-2 py-0.5 rounded-md transition-all">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-help-circle w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
                   <span>How to find?</span>
                 </button>
               </div>
@@ -500,7 +583,7 @@
                   <option value="Unsure">Unsure / Need help identifying</option>
                 </select>
                 <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
                 </div>
               </div>
             </div>
@@ -524,7 +607,7 @@
                   <option value="Puncture repair only">Puncture Repair Only</option>
                 </select>
                 <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
                 </div>
               </div>
             </div>
@@ -535,7 +618,7 @@
             <div class="flex items-center justify-between mb-1.5">
               <label class="text-sm font-semibold text-slate-200">Tyre Size (Optional)</label>
               <button type="button" onclick="toggleHelpBox('tyreHelpBox')" class="cursor-pointer inline-flex items-center gap-1 text-[11px] font-bold text-signal-bright hover:text-white bg-signal/20 hover:bg-signal/30 px-2 py-0.5 rounded-md transition-all">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-help-circle w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
                 <span>Where is this?</span>
               </button>
             </div>
@@ -553,7 +636,7 @@
                 205 / 55 R16
               </div>
               <p class="text-[11px] text-muted">
-                Can't see it? Leave it blank and write your vehicle registration below.
+                Can't see it? Leave it blank and enter your vehicle registration above.
               </p>
             </div>
           </div>
@@ -567,12 +650,12 @@
           <!-- Dual-Action Submit Buttons -->
           <div class="mt-2 grid sm:grid-cols-2 gap-3">
             <button type="button" onclick="handleSubmit('whatsapp')" class="inline-flex items-center justify-center gap-2 h-14 w-full rounded-xl bg-emerald-600 hover:bg-emerald-500 text-sm sm:text-base font-extrabold text-white transition-all hover:scale-[1.01] active:scale-95 shadow-lg shadow-emerald-950/40 cursor-pointer">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle w-5 h-5"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
               <span id="btnTextWhatsapp">Send via WhatsApp</span>
             </button>
 
             <button type="button" onclick="handleSubmit('sms')" class="inline-flex items-center justify-center gap-2 h-14 w-full rounded-xl bg-signal hover:bg-signal-bright text-sm sm:text-base font-extrabold text-white transition-all hover:scale-[1.01] active:scale-95 signal-glow cursor-pointer">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send w-5 h-5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
               <span id="btnTextSMS">Send via Text (SMS)</span>
             </button>
           </div>
@@ -582,19 +665,84 @@
         <!-- Confirmation State -->
         <div id="formSuccessMessage" class="hidden mt-10 rounded-2xl border border-emerald-500/40 bg-emerald-950/40 p-8 text-center">
           <div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-400 mb-4 ring-8 ring-emerald-500/10">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 w-10 h-10"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
           </div>
           <h3 class="font-display text-2xl font-bold text-white">Details Dispatched!</h3>
           <p class="mt-2 text-slate-300 text-sm max-w-md mx-auto">
             Your details have been formatted and sent. Our mobile technician team will confirm shortly.
           </p>
-          <div class="mt-6">
+          <div class="mt-6 flex flex-col items-center gap-3">
             <a href="tel:07576487988" class="inline-flex items-center gap-2 text-sm font-bold text-signal-bright underline">
               Need immediate phone dispatch? Call 07576 487988
             </a>
+            <button type="button" onclick="resetFormView()" class="text-xs text-slate-400 hover:text-white underline cursor-pointer">
+              Edit details or send again
+            </button>
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <!-- FAQ Section for Drivers & AI Answer Engines -->
+    <section class="bg-slate-deep py-16 sm:py-20">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <div class="text-xs font-bold uppercase tracking-widest text-signal-bright font-display">Common Questions</div>
+          <h2 class="mt-2 font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-white">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="mt-8 space-y-3">
+          <details class="group rounded-xl border border-bordercol bg-card p-5">
+            <summary class="flex cursor-pointer items-center justify-between font-display text-sm sm:text-base font-bold text-white">
+              <span>How fast can Tyre Nation reach me for an emergency call-out?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright transition-transform group-open:rotate-180 shrink-0 ml-2"><path d="m6 9 6 6 6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              Our average roadside arrival time across South West England and South Wales is 30 to 60 minutes (averaging 47 minutes over the last 30 days), depending on traffic and exact motorway location.
+            </p>
+          </details>
+
+          <details class="group rounded-xl border border-bordercol bg-card p-5">
+            <summary class="flex cursor-pointer items-center justify-between font-display text-sm sm:text-base font-bold text-white">
+              <span>Do you operate 24/7 including nights, weekends, and bank holidays?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright transition-transform group-open:rotate-180 shrink-0 ml-2"><path d="m6 9 6 6 6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              Yes. Tyre Nation dispatches mobile fitting vans 24 hours a day, 7 days a week, 365 days a year—including bank holidays and overnight motorway emergencies.
+            </p>
+          </details>
+
+          <details class="group rounded-xl border border-bordercol bg-card p-5">
+            <summary class="flex cursor-pointer items-center justify-between font-display text-sm sm:text-base font-bold text-white">
+              <span>Which areas and motorways do you cover?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright transition-transform group-open:rotate-180 shrink-0 ml-2"><path d="m6 9 6 6 6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              We cover Bristol, Bath, Cardiff, Newport, Swindon, Gloucester, Weston-super-Mare, the M4 and M5 corridors, the Severn Bridges, and all surrounding towns.
+            </p>
+          </details>
+
+          <details class="group rounded-xl border border-bordercol bg-card p-5">
+            <summary class="flex cursor-pointer items-center justify-between font-display text-sm sm:text-base font-bold text-white">
+              <span>What tyre sizes and brands do you carry on the van?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright transition-transform group-open:rotate-180 shrink-0 ml-2"><path d="m6 9 6 6 6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              We stock budget, mid-range, and premium tyres (Michelin, Continental, Pirelli, Bridgestone, and Goodyear) across wheel sizes from 13-inch to 22-inch for cars, 4x4s, and vans.
+            </p>
+          </details>
+
+          <details class="group rounded-xl border border-bordercol bg-card p-5">
+            <summary class="flex cursor-pointer items-center justify-between font-display text-sm sm:text-base font-bold text-white">
+              <span>How can I pay at the roadside?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright transition-transform group-open:rotate-180 shrink-0 ml-2"><path d="m6 9 6 6 6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              All Tyre Nation mobile fitting vans carry card terminals for instant contactless, Apple Pay, Google Pay, and chip-and-PIN payments once your tyre is fitted and balanced.
+            </p>
+          </details>
+        </div>
       </div>
     </section>
   </main>
@@ -624,7 +772,7 @@
         <div>
           <div class="text-xs font-bold uppercase tracking-widest text-signal-bright font-display">Emergency Dispatch</div>
           <a href="tel:07576487988" class="mt-3 flex items-center gap-2 font-display text-2xl font-extrabold text-white hover:text-signal-bright transition-colors">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-call w-5 h-5 text-signal-bright"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-signal-bright"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
             07576 487988
           </a>
           <p class="mt-2 text-sm text-muted">Available 24 hours, 7 days a week.</p>
@@ -641,11 +789,11 @@
         <div class="flex items-center gap-2">
           <p>© 2026 TyreNation LTD. All rights reserved.</p>
           <span class="text-bordercol">|</span>
-          <span class="text-[11px] font-mono opacity-60">v1.2.1</span>
+          <span class="text-[11px] font-mono opacity-60">v1.2.2</span>
         </div>
         <div class="flex items-center gap-6">
-          <a href="https://instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
-            <i data-lucide="instagram" class="w-4 h-4 text-signal-bright"></i>
+          <a href="https://instagram.com/tyrenationltd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-signal-bright"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
             <span>Instagram</span>
           </a>
           <a href="./policy/" class="hover:text-white transition-colors underline underline-offset-4">Terms &amp; Privacy Policy</a>
@@ -654,10 +802,18 @@
     </div>
   </footer>
 
-  <!-- Deferred Scripts -->
-  <script src="https://unpkg.com/lucide@latest" defer onload="lucide.createIcons()"></script>
+  <!-- Interactive Form & Booking Script -->
   <script>
     let currentMode = 'emergency';
+
+    // Block past dates in the Pre-Book date picker
+    document.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('userPrebookDate');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+      }
+    });
 
     function switchServiceMode(mode) {
       currentMode = mode;
@@ -682,7 +838,6 @@
         locationLabel.textContent = 'Roadside Location / Postcode';
         locationInput.placeholder = 'e.g. BS1 4DJ, M4 J18-19, A4';
       }
-      if (window.lucide) lucide.createIcons();
     }
 
     function openDatePicker() {
@@ -712,32 +867,31 @@
 
     function toggleHelpBox(boxId) {
       const box = document.getElementById(boxId);
-      if (box.classList.contains('hidden')) {
-        box.classList.remove('hidden');
-      } else {
-        box.classList.add('hidden');
-      }
-      if (window.lucide) lucide.createIcons();
+      box.classList.toggle('hidden');
+    }
+
+    function resetFormView() {
+      document.getElementById('formSuccessMessage').classList.add('hidden');
+      document.getElementById('tyreContactForm').classList.remove('hidden');
     }
 
     function handleSubmit(channel) {
       const form = document.getElementById('tyreContactForm');
-      
       if (!form.reportValidity()) {
         return;
       }
 
-      const dispatchNumber = "07576487988";       
-      const intlDispatchNumber = "447123456789"; 
+      const dispatchNumber = "07576487988";
+      const intlDispatchNumber = "447576487988";
 
-      const name = document.getElementById('userName').value;
-      const phone = document.getElementById('userPhone').value;
+      const name = document.getElementById('userName').value.trim();
+      const phone = document.getElementById('userPhone').value.trim();
       const reg = document.getElementById('userReg').value.toUpperCase().trim();
       const tyreCount = document.getElementById('userTyreCount').value;
       const direction = document.getElementById('userDirection').value;
-      const location = document.getElementById('userLocation').value;
-      const tyre = document.getElementById('userTyre').value || 'Look up via reg';
-      const note = document.getElementById('userNote').value || 'None';
+      const location = document.getElementById('userLocation').value.trim();
+      const tyre = document.getElementById('userTyre').value.trim() || 'Look up via reg';
+      const note = document.getElementById('userNote').value.trim() || 'None';
 
       const btnWhatsapp = document.getElementById('btnTextWhatsapp');
       const btnSMS = document.getElementById('btnTextSMS');
@@ -749,6 +903,9 @@
       function dispatchMessage(lat, lng) {
         if (dispatched) return;
         dispatched = true;
+
+        if (btnWhatsapp) btnWhatsapp.textContent = 'Send via WhatsApp';
+        if (btnSMS) btnSMS.textContent = 'Send via Text (SMS)';
 
         let header = currentMode === 'emergency' 
           ? `🚨 EMERGENCY TYRE CALL-OUT (TYRE NATION | 24/7)\n\n`
@@ -779,7 +936,6 @@
 
         message += `📍 Location: ${location}\n\n`;
 
-        // Direct sat-nav routing links for drivers
         if (lat && lng) {
           message += `🗺️ Roadside Sat-Nav Routing:\n` +
                      `• Waze: https://waze.com/ul?ll=${lat},${lng}&navigate=yes\n` +
@@ -787,8 +943,8 @@
         } else {
           const encodedLoc = encodeURIComponent(location);
           message += `🗺️ Sat-Nav Routing:\n` +
-                     `• Waze: https://waze.com/ul?q=${encodedLoc}&navigate=yes\n` +
-                     `• Google Maps: https://maps.google.com/?q=${encodedLoc}\n\n`;
+                     `• Google Maps: https://maps.google.com/?q=${encodedLoc}\n` +
+                     `• Waze: https://www.waze.com/ul?q=${encodedLoc}&navigate=yes\n\n`;
         }
 
         message += `🔧 Tyre Size: ${tyre}\n` +
@@ -796,7 +952,6 @@
 
         document.getElementById('tyreContactForm').classList.add('hidden');
         document.getElementById('formSuccessMessage').classList.remove('hidden');
-        if (window.lucide) lucide.createIcons();
 
         if (channel === 'whatsapp') {
           window.location.href = `https://wa.me/${intlDispatchNumber}?text=${encodeURIComponent(message)}`;
@@ -819,7 +974,7 @@
             const lng = pos.coords.longitude.toFixed(5);
             dispatchMessage(lat, lng);
           },
-          (err) => {
+          () => {
             clearTimeout(safetyTimer);
             dispatchMessage(null, null);
           },
