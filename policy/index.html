@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Service Terms & Privacy Policy | Tyre Nation</title>
+  <title>Service Terms &amp; Privacy Policy | Tyre Nation</title>
   <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://tyre-nation.com/policy/">
 
   <!-- Favicon & Web App Manifest Assets -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -13,12 +14,20 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
+  <!-- Consistent Brand Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=Sora:wght@700;800;900&amp;display=swap">
+
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+            display: ['Sora', 'sans-serif'],
+          },
           colors: {
             signal: '#ef4444',
             'signal-bright': '#f87171',
@@ -38,12 +47,12 @@
   <!-- Header -->
   <header class="bg-slate-deep border-b border-bordercol py-4 px-6">
     <div class="max-w-4xl mx-auto flex items-center justify-between">
-      <a href="../" class="font-extrabold text-base sm:text-lg tracking-tight text-white flex items-center gap-2 hover:text-signal-bright transition-colors">
+      <a href="../" class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white flex items-center gap-2 hover:text-signal-bright transition-colors">
         <span>← Back to</span>
         <span>Tyre Nation <span class="text-signal">| 24/7</span></span>
       </a>
       <a href="tel:07576487988" class="text-xs sm:text-sm font-bold text-signal hover:text-signal-bright flex items-center gap-1.5 transition-colors">
-        <i data-lucide="phone-call" class="w-4 h-4"></i>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
         07576 487988
       </a>
     </div>
@@ -53,109 +62,134 @@
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 flex-grow w-full">
     <div class="rounded-2xl border border-bordercol bg-card p-6 sm:p-10 space-y-8">
       
-      <div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Service Terms & Privacy Policy</h1>
-        <p class="text-xs text-muted mt-1">Tyre Nation · South West England & South Wales · <span class="text-slate-300">Last Updated: October 2026</span></p>
+      <!-- Page Title & Quick Jump Navigation -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Service Terms &amp; Privacy Policy</h1>
+          <p class="text-xs text-muted mt-1">Tyre Nation · South West England &amp; South Wales · <span class="text-slate-300">Last Updated: December 2026</span></p>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-bold">
+          <a href="#terms" class="rounded-lg border border-bordercol bg-slate-deep px-3 py-1.5 text-slate-200 hover:border-signal hover:text-white transition-colors">Service Terms</a>
+          <a href="#privacy" class="rounded-lg border border-signal/40 bg-signal/15 px-3 py-1.5 text-signal-bright hover:bg-signal/25 transition-colors">Privacy Policy</a>
+        </div>
       </div>
 
       <!-- Statutory Company Information -->
       <section class="rounded-xl border border-bordercol bg-slate-deep/70 p-5 sm:p-6 space-y-3">
-        <h2 class="text-xs font-bold text-signal-bright uppercase tracking-widest font-display">Statutory Business Information</h2>
+        <h2 class="text-xs font-bold text-signal-bright uppercase tracking-widest font-display">Statutory Business &amp; Data Controller Information</h2>
         <p class="text-sm text-slate-200">
-          <strong class="text-white">Tyre Nation</strong> is a trading style of <strong class="text-white">TyreNation LTD</strong>, incorporated in England and Wales.
+          <strong class="text-white">Tyre Nation</strong> is a trading style of <strong class="text-white">TyreNation LTD</strong>, incorporated in England and Wales. For the purposes of the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, TyreNation LTD is the Data Controller.
         </p>
-        <div class="pt-2 border-t border-bordercol/60 space-y-2 text-xs text-slate-300">
+        <div class="pt-2 border-t border-bordercol/60 grid sm:grid-cols-2 gap-2 text-xs text-slate-300">
           <div><span class="text-muted">Company Number:</span> <strong class="text-white font-semibold">17494520</strong></div>
           <div><span class="text-muted">Jurisdiction:</span> <strong class="text-white font-semibold">England &amp; Wales</strong></div>
           <div><span class="text-muted">Registered Office:</span> <span class="text-slate-200">14 Museum Place, Cardiff, Wales, CF10 3BH</span></div>
+          <div><span class="text-muted">Data &amp; General Enquiries:</span> <a href="mailto:info@tyre-nation.com" class="text-signal-bright hover:underline">info@tyre-nation.com</a></div>
         </div>
       </section>
 
-      <!-- Section 1: Dispatch -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">1. Emergency Roadside Dispatch</h2>
-        <p>• <strong>Arrival Times:</strong> Quoted arrival estimates (e.g. 30–60 minutes) are targets provided in good faith and depend on live traffic conditions, weather, and incidents across the M4, M5, Severn crossings, and surrounding road networks.</p>
-        <p>• <strong>Roadside Safety:</strong> If you are stranded on a motorway hard shoulder or active carriageway, you must remain behind safety barriers where available. Technicians reserve the right to delay or abort fitting if on-site safety cannot be maintained.</p>
-        <p>• <strong>Cancellations:</strong> Once a dedicated technician van has been dispatched to your location, call-out and transit costs are non-refundable.</p>
-        <p>• <strong>Customer-Supplied Information:</strong> It is the customer's responsibility to provide the correct tyre size and vehicle location. If a technician arrives on-site and the tyre requested does not fit the vehicle due to customer error, standard call-out and dispatch charges remain payable.</p>
-      </section>
-
-      <!-- Section 2: Home & Workplace Appointments -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">2. Pre-Booked Home & Workplace Fitting</h2>
-        <p>• <strong>Slot Confirmation:</strong> Preferred dates and time slots submitted via our online form are requests and remain provisional until confirmed directly by our dispatch team via phone call, WhatsApp, or SMS.</p>
-        <p>• <strong>Emergency Priority Rescheduling:</strong> Because Tyre Nation operates an active 24/7 rapid emergency service across motorway networks, pre-booked appointments may occasionally need to be adjusted or rescheduled if mobile technicians are held up by hazardous roadside emergencies. We will always communicate any schedule changes promptly.</p>
-        <p>• <strong>Driveway & Property Access:</strong> For home and workplace bookings, vehicles must be parked on flat, solid ground with sufficient space surrounding the vehicle for mobile tyre jacks and technician equipment.</p>
-      </section>
-
-      <!-- Section 3: Pricing, Deposits & Payments -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">3. Pricing, Deposits & Payment Terms</h2>
-        <p>• <strong>Upfront Booking Deposit:</strong> To secure call-outs and allocate stock, an upfront deposit must be paid before a technician is dispatched to your vehicle. The exact deposit amount is determined based on the job requirements, factoring in dispatch distance, time of call (e.g. night/weekend emergency), and specific tyre specifications.</p>
-        <p>• <strong>Deposit Forfeiture:</strong> Once a technician is en route, this deposit is non-refundable if the service is cancelled by the customer or if incorrect vehicle/tyre information prevents completion of the job.</p>
-        <p>• <strong>Remaining Balance:</strong> The remaining balance of the total quoted price is payable on-site immediately upon completion of fitting via card or agreed payment method.</p>
-        <p>• <strong>Included Services:</strong> Quoted pricing covers the tyre, mobile fitting, standard rubber valve replacement, balancing, and environmental tyre disposal unless stated otherwise.</p>
-        <p>• <strong>Specialist Equipment:</strong> Vehicles equipped with electronic TPMS sensors requiring replacement or requiring locking wheel nut removal services may incur standard additional component charges.</p>
-      </section>
-
-      <!-- Section 4: Wheel Safety, Repairs & Liabilities -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">4. Wheel Safety, Repairs & Liabilities</h2>
-        <p>• <strong>Locking Wheel Nut Keys:</strong> Customers must supply the correct locking wheel nut key on arrival. We accept no liability for damage resulting from previously overtightened, corroded, or damaged wheel bolts/keys installed by third parties.</p>
-        <p>• <strong>Puncture Repairs (BS AU 159):</strong> Puncture repairs are carried out strictly according to British Standard BS AU 159. If a tyre is deemed unrepairable due to shoulder/sidewall penetration, run-flat driving, or internal carcass separation, a replacement tyre must be fitted for road safety.</p>
-        <p>• <strong>Pre-Existing Rim & TPMS Conditions:</strong> We are not liable for pre-existing cracked alloys, structural rim buckles, bead corrosion preventing an airtight seal, or seized/faulty TPMS valves.</p>
-        <p>• <strong>Wheel Retorque Notice:</strong> As standard UK automotive safety best practice, customers are advised to inspect and re-torque wheel nuts after driving approximately 30–50 miles following mobile tyre replacement.</p>
-        <p>• <strong>Warranty:</strong> All new tyres supplied carry standard manufacturer warranties covering material or manufacturing defects. Warranties strictly exclude road hazard damage (potholes, curbing, punctures, or uneven tread wear from suspension misalignment).</p>
-      </section>
-
-      <!-- Section 5: Online Forms, Messaging & Carrier Rates -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">5. Online Booking Forms & Messaging Costs</h2>
-        <p>• <strong>Free Platform Transmission:</strong> Submitting a dispatch or booking request via WhatsApp uses standard data / Wi-Fi and incurs zero service charges from Tyre Nation.</p>
-        <p>• <strong>SMS Carrier Rates:</strong> If you choose to send your booking via standard Text (SMS), our dispatch destination is a standard UK mobile number (07xxx). Tyre Nation does not charge any premium fee for receiving messages; however, standard SMS rates determined by your mobile provider may apply if you do not have inclusive text allowances on your monthly plan.</p>
-      </section>
-
-      <!-- Section 6: Location Access & Privacy -->
-      <section id="privacy" class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">6. Location Data & UK GDPR Privacy</h2>
-        <div class="rounded-xl border border-signal/30 bg-slate-deep p-4 text-xs sm:text-sm text-slate-200 space-y-2">
-          <p class="font-bold text-white flex items-center gap-1.5 text-signal-bright">
-            <i data-lucide="shield-check" class="w-4 h-4 shrink-0"></i>
-            Strict Permission-Only Location Access
-          </p>
-          <p>
-            We <strong>never</strong> access, track, or collect your GPS location automatically without your explicit consent. Your browser or mobile device will strictly prompt you for permission (<em>"Allow Tyre Nation to access your location?"</em>) when you submit your dispatch request.
-          </p>
+      <!-- PART 1: SERVICE TERMS -->
+      <div id="terms" class="pt-2 space-y-8">
+        <div class="border-b border-bordercol pb-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-muted font-display">Part I · Terms of Service</span>
         </div>
-        <p>• <strong>Explicit Consent Only:</strong> Location coordinates are only retrieved if you actively click <em>"Allow"</em> on your device prompt. If you deny or dismiss the prompt, zero location data is accessed, and we rely purely on the address or junction you typed.</p>
-        <p>• <strong>Single-Use Dispatch Purpose:</strong> Coordinates are used solely to generate your emergency dispatch message (via WhatsApp or SMS) so the technician can navigate directly to your vehicle.</p>
-        <p>• <strong>UK GDPR Compliance:</strong> Customer contact details and invoice records are processed solely for fulfilling roadside services and statutory accounting/tax records in compliance with the Data Protection Act 2018. We never sell, lease, or distribute customer details to third-party marketing networks.</p>
-      </section>
 
-      <!-- Section 7: Policy Changes & Amendments -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">7. Policy Updates & Amendments</h2>
-        <p>• TyreNation LTD reserves the right to revise, modify, or update these Service Terms and Privacy Policy at any time without prior notice.</p>
-        <p>• Any changes will take effect immediately upon being posted to this page, with the latest revision date clearly indicated above.</p>
-      </section>
+        <!-- Section 1: Dispatch -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">1. Emergency Roadside Dispatch</h2>
+          <p>• <strong>Arrival Times:</strong> Quoted arrival estimates (e.g. 30–60 minutes) are targets provided in good faith and depend on live traffic conditions, weather, and incidents across the M4, M5, Severn crossings, and surrounding road networks.</p>
+          <p>• <strong>Roadside Safety:</strong> If you are stranded on a motorway hard shoulder or active carriageway, you must remain behind safety barriers where available. Technicians reserve the right to delay or abort fitting if on-site safety cannot be maintained.</p>
+          <p>• <strong>Cancellations:</strong> Once a dedicated technician van has been dispatched to your location, call-out and transit costs are non-refundable.</p>
+          <p>• <strong>Customer-Supplied Information:</strong> It is the customer's responsibility to provide the correct tyre size and vehicle location. If a technician arrives on-site and the tyre requested does not fit the vehicle due to customer error, standard call-out and dispatch charges remain payable.</p>
+        </section>
 
-      <!-- Section 8: Contact -->
-      <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
-        <h2 class="text-base font-bold text-white uppercase tracking-wider text-signal-bright">8. Dispatch Contact</h2>
-        <p>For immediate emergency tyre requests or queries regarding your service:</p>
-        <p class="font-semibold text-white">Emergency Dispatch: <a href="tel:07576487988" class="text-signal-bright underline">07576 487988</a> (24 Hours / 7 Days)</p>
-      </section>
+        <!-- Section 2: Home & Workplace Appointments -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">2. Pre-Booked Home &amp; Workplace Fitting</h2>
+          <p>• <strong>Slot Confirmation:</strong> Preferred dates and time slots submitted via our online form are requests and remain provisional until confirmed directly by our dispatch team via phone call, WhatsApp, or SMS.</p>
+          <p>• <strong>Emergency Priority Rescheduling:</strong> Because Tyre Nation operates an active 24/7 rapid emergency service across motorway networks, pre-booked appointments may occasionally need to be adjusted or rescheduled if mobile technicians are held up by hazardous roadside emergencies. We will always communicate any schedule changes promptly.</p>
+          <p>• <strong>Driveway &amp; Property Access:</strong> For home and workplace bookings, vehicles must be parked on flat, solid ground with sufficient space surrounding the vehicle for mobile tyre jacks and technician equipment.</p>
+        </section>
+
+        <!-- Section 3: Pricing, Deposits & Payments -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">3. Pricing, Deposits &amp; Payment Terms</h2>
+          <p>• <strong>Upfront Booking Deposit:</strong> To secure call-outs and allocate stock, an upfront deposit must be paid before a technician is dispatched to your vehicle. The exact deposit amount is determined based on the job requirements, factoring in dispatch distance, time of call (e.g. night/weekend emergency), and specific tyre specifications.</p>
+          <p>• <strong>Deposit Forfeiture:</strong> Once a technician is en route, this deposit is non-refundable if the service is cancelled by the customer or if incorrect vehicle/tyre information prevents completion of the job.</p>
+          <p>• <strong>Remaining Balance:</strong> The remaining balance of the total quoted price is payable on-site immediately upon completion of fitting via card or agreed payment method.</p>
+          <p>• <strong>Included Services:</strong> Quoted pricing covers the tyre, mobile fitting, standard rubber valve replacement, balancing, and environmental tyre disposal unless stated otherwise.</p>
+          <p>• <strong>Specialist Equipment:</strong> Vehicles equipped with electronic TPMS sensors requiring replacement or requiring locking wheel nut removal services may incur standard additional component charges.</p>
+        </section>
+
+        <!-- Section 4: Wheel Safety, Repairs & Liabilities -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">4. Wheel Safety, Repairs &amp; Liabilities</h2>
+          <p>• <strong>Locking Wheel Nut Keys:</strong> Customers must supply the correct locking wheel nut key on arrival. We accept no liability for damage resulting from previously overtightened, corroded, or damaged wheel bolts/keys installed by third parties.</p>
+          <p>• <strong>Puncture Repairs (BS AU 159):</strong> Puncture repairs are carried out strictly according to British Standard BS AU 159. If a tyre is deemed unrepairable due to shoulder/sidewall penetration, run-flat driving, or internal carcass separation, a replacement tyre must be fitted for road safety.</p>
+          <p>• <strong>Pre-Existing Rim &amp; TPMS Conditions:</strong> We are not liable for pre-existing cracked alloys, structural rim buckles, bead corrosion preventing an airtight seal, or seized/faulty TPMS valves.</p>
+          <p>• <strong>Wheel Retorque Notice:</strong> As standard UK automotive safety best practice, customers are advised to inspect and re-torque wheel nuts after driving approximately 30–50 miles following mobile tyre replacement.</p>
+          <p>• <strong>Warranty:</strong> All new tyres supplied carry standard manufacturer warranties covering material or manufacturing defects. Warranties strictly exclude road hazard damage (potholes, curbing, punctures, or uneven tread wear from suspension misalignment).</p>
+        </section>
+      </div>
+
+      <!-- PART 2: PRIVACY POLICY (UK GDPR) -->
+      <div id="privacy" class="pt-6 space-y-8">
+        <div class="border-b border-bordercol pb-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-signal-bright font-display">Part II · UK GDPR Privacy Notice</span>
+        </div>
+
+        <!-- Section 5: What Data We Collect -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">5. What Personal Data We Collect</h2>
+          <p>We only collect personal information necessary to identify your vehicle, locate your breakdown or appointment address, and complete your tyre fitting service:</p>
+          <p>• <strong>Booking &amp; Contact Details:</strong> Your name, mobile phone number, vehicle registration number (VRN), tyre size/quantity, service preferences, and any additional access or roadside notes you enter.</p>
+          <p>• <strong>Written Location Information:</strong> Postcodes, street addresses, motorway junction details, or direction of travel provided by you.</p>
+          <p>• <strong>Permission-Based GPS Coordinates:</strong> Exact latitude and longitude coordinates retrieved <em>only</em> when you explicitly grant browser location permission during an emergency dispatch form submission or via our dedicated GPS Pin Locator tool (<code>/Location</code>).</p>
+          <p>• <strong>No Tracking Cookies or Advertising Pixels:</strong> Our website does <strong>not</strong> use third-party advertising trackers, behavioral profiling cookies, or background location monitoring.</p>
+        </section>
+
+        <!-- Section 6: How Data is Collected & Transmitted (Data in Transit) -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">6. How Data is Collected &amp; Data in Transit</h2>
+          <div class="rounded-xl border border-signal/30 bg-slate-deep p-4 text-xs sm:text-sm text-slate-200 space-y-2">
+            <p class="font-bold flex items-center gap-1.5 text-signal-bright">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 shrink-0"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              HTTPS Encryption &amp; Direct Client-Side Handoff
+            </p>
+            <p>
+              All pages on <strong>https://tyre-nation.com</strong> are served strictly over encrypted <strong>HTTPS (TLS)</strong> connections. Our website does not store form submissions or GPS pins in an intermediary web server database.
+            </p>
+          </div>
+          <p>• <strong>Strict Permission-Only GPS Access:</strong> We never access your GPS location automatically. Your device will explicitly prompt you for permission (<em>"Allow tyre-nation.com to access your location?"</em>). If you deny permission or have Location Services turned off, zero GPS data is collected or transmitted.</p>
+          <p>• <strong>Direct Messaging Transmission (WhatsApp &amp; SMS):</strong> When you submit a request or share a pin, your browser formats your details locally on your device and hands them directly to your chosen messaging application:</p>
+          <p class="pl-4">– <strong>WhatsApp:</strong> Messages and GPS navigation links are transmitted directly to our dispatch account (<code>07576 487988</code>) protected by WhatsApp's end-to-end encryption in transit. Tyre Nation charges zero fees for WhatsApp transmission.</p>
+          <p class="pl-4">– <strong>Text Message (SMS):</strong> Messages are sent via your mobile carrier's SMS network to our standard UK mobile number (<code>07576 487988</code>). Standard network text rates set by your mobile provider may apply if you do not have an inclusive SMS allowance.</p>
+        </section>
+
+        <!-- Section 7: Where Data is Stored & Retention -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">7. Where Data is Stored &amp; Retention</h2>
+          <p>• <strong>Dispatch Communications (WhatsApp Business &amp; Mobile Logs):</strong> Incoming booking details, call logs, SMS messages, and shared GPS pins are received and stored within TyreNation LTD's password- and PIN-protected business devices on <strong>WhatsApp Business</strong> and standard carrier logs strictly for coordinating technician dispatch and roadside navigation.</p>
+          <p>• <strong>Payment &amp; Accounting Records:</strong> Roadside card payments are processed securely via encrypted mobile card terminals (we do not write down or store raw card numbers). Job invoices and transaction receipts are retained for <strong>6 years</strong> in compliance with statutory UK HMRC tax and accounting obligations.</p>
+          <p>• <strong>Lawful Basis &amp; Non-Disclosure:</strong> Under UK GDPR Article 6(1)(b) and 6(1)(c), we process your data solely to perform the service contract you requested and meet legal accounting duties. We never sell, rent, or distribute your personal data to third-party marketers.</p>
+        </section>
+
+        <!-- Section 8: Your UK GDPR Rights & Policy Updates -->
+        <section class="space-y-3 text-sm text-slate-300 leading-relaxed pt-4 border-t border-bordercol">
+          <h2 class="font-display text-base font-bold uppercase tracking-wider text-signal-bright">8. Your Data Rights &amp; Policy Updates</h2>
+          <p>• <strong>Your Rights Under UK GDPR:</strong> You have the right to request access to the personal information we hold about you, ask for inaccurate details to be corrected, or request deletion of your dispatch messages (where not overridden by statutory HMRC invoice retention rules). To exercise these rights, email <a href="mailto:info@tyre-nation.com" class="text-signal-bright underline">info@tyre-nation.com</a>.</p>
+          <p>• <strong>Policy Amendments:</strong> TyreNation LTD reserves the right to update these Service Terms and Privacy Policy at any time. Any updates take effect immediately upon posting to this page, reflected by the revision date at the top.</p>
+          <p class="pt-2 font-semibold text-white">24/7 Emergency Dispatch: <a href="tel:07576487988" class="text-signal-bright underline">07576 487988</a> · Email: <a href="mailto:info@tyre-nation.com" class="text-signal-bright underline">info@tyre-nation.com</a></p>
+        </section>
+      </div>
 
     </div>
   </main>
 
   <!-- Footer -->
   <footer class="bg-slate-deep border-t border-bordercol py-6 px-6 text-center text-xs text-muted">
-    <p>© 2026 TyreNation LTD. Emergency Mobile Tyre Fitting across South West England & South Wales.</p>
+    <p>© 2026 TyreNation LTD (CRN: 17494520). Emergency Mobile Tyre Fitting across South West England &amp; South Wales.</p>
   </footer>
 
-  <script>
-    lucide.createIcons();
-  </script>
 </body>
 </html>
