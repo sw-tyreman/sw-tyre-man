@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth overflow-x-hidden">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,25 +41,74 @@
       }
     }
   </script>
+  <style>
+    .text-glow {
+      text-shadow: 0 0 24px rgba(239, 68, 68, 0.75), 0 0 45px rgba(239, 68, 68, 0.4);
+    }
+    .signal-glow {
+      box-shadow: 0 0 28px -2px rgba(239, 68, 68, 0.6);
+    }
+    .hazard-band {
+      background: repeating-linear-gradient(
+        -45deg,
+        #ef4444,
+        #ef4444 10px,
+        #0b0f17 10px,
+        #0b0f17 20px
+      );
+    }
+  </style>
 </head>
-<body class="bg-charcoal text-slate-100 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-signal selection:text-white">
+<body class="bg-charcoal text-slate-100 font-sans antialiased overflow-x-hidden min-h-screen flex flex-col justify-between selection:bg-signal selection:text-white">
 
-  <!-- Header -->
-  <header class="bg-slate-deep border-b border-bordercol py-4 px-6">
-    <div class="max-w-4xl mx-auto flex items-center justify-between">
-      <a href="../" class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white flex items-center gap-2 hover:text-signal-bright transition-colors">
-        <span>← Back to</span>
-        <span>Tyre Nation <span class="text-signal">| 24/7</span></span>
-      </a>
-      <a href="tel:07576487988" class="text-xs sm:text-sm font-bold text-signal hover:text-signal-bright flex items-center gap-1.5 transition-colors">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
-        07576 487988
-      </a>
+  <!-- Fixed Top Header (Identical to Main Page) -->
+  <div class="fixed top-0 inset-x-0 z-50">
+    <div class="hidden md:block w-full bg-slate-deep border-b border-signal/20">
+      <div class="mx-auto max-w-7xl px-6 py-2 flex items-center justify-between text-xs sm:text-sm">
+        <div class="flex items-center gap-2 text-signal">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="absolute inline-flex h-full w-full rounded-full bg-signal opacity-75 animate-ping"></span>
+            <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-signal"></span>
+          </span>
+          <span class="font-extrabold tracking-wider">TYRE NATION | 24/7 EMERGENCY CALL OUT</span>
+          <span class="text-muted">·</span>
+          <span class="text-muted">Available across South West England &amp; South Wales</span>
+        </div>
+        <a href="tel:07576487988" class="flex items-center gap-2 font-bold text-signal hover:text-signal-bright transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+          07576 487988
+        </a>
+      </div>
     </div>
-  </header>
 
-  <!-- Main Policy Content -->
-  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-12 flex-grow w-full">
+    <!-- Main Navigation Bar -->
+    <header class="bg-charcoal/95 backdrop-blur-md border-b border-bordercol">
+      <div class="hazard-band h-1 w-full" aria-hidden="true"></div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <a href="../" class="font-display font-extrabold text-base sm:text-xl tracking-tight text-white truncate hover:opacity-90 transition-opacity">
+            Tyre Nation <span class="text-signal text-glow">| 24/7</span>
+          </a>
+          <a href="../" class="hidden sm:inline-flex items-center gap-1 rounded-lg border border-bordercol bg-card px-2.5 py-1 text-xs font-semibold text-slate-300 hover:border-signal hover:text-white transition-colors">
+            ← Home
+          </a>
+        </div>
+        <div class="flex items-center gap-2">
+          <a href="../" class="sm:hidden inline-flex items-center rounded-lg border border-bordercol bg-card px-2.5 py-2 text-xs font-semibold text-slate-300 hover:border-signal hover:text-white transition-colors">
+            ← Home
+          </a>
+          <a href="tel:07576487988" class="inline-flex items-center gap-1.5 sm:gap-2 rounded-lg bg-signal px-3.5 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-extrabold text-white transition-all hover:scale-105 active:scale-95 signal-glow whitespace-nowrap">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 shrink-0"><path d="M13 2a9 9 0 0 1 9 9"></path><path d="M13 6a5 5 0 0 1 5 5"></path><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            <span class="sm:hidden">Call Now</span>
+            <span class="hidden sm:inline">Call Dispatch</span>
+          </a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- Main Policy Content (padded for fixed header) -->
+  <main class="pt-[85px] md:pt-[125px] pb-12 max-w-4xl mx-auto px-4 sm:px-6 flex-grow w-full">
     <div class="rounded-2xl border border-bordercol bg-card p-6 sm:p-10 space-y-8">
       
       <!-- Page Title & Quick Jump Navigation -->
@@ -89,7 +138,7 @@
       </section>
 
       <!-- PART 1: SERVICE TERMS -->
-      <div id="terms" class="pt-2 space-y-8">
+      <div id="terms" class="pt-2 space-y-8 scroll-mt-28">
         <div class="border-b border-bordercol pb-2">
           <span class="text-xs font-bold uppercase tracking-widest text-muted font-display">Part I · Terms of Service</span>
         </div>
@@ -133,7 +182,7 @@
       </div>
 
       <!-- PART 2: PRIVACY POLICY (UK GDPR) -->
-      <div id="privacy" class="pt-6 space-y-8">
+      <div id="privacy" class="pt-6 space-y-8 scroll-mt-28">
         <div class="border-b border-bordercol pb-2">
           <span class="text-xs font-bold uppercase tracking-widest text-signal-bright font-display">Part II · UK GDPR Privacy Notice</span>
         </div>
@@ -187,8 +236,11 @@
   </main>
 
   <!-- Footer -->
-  <footer class="bg-slate-deep border-t border-bordercol py-6 px-6 text-center text-xs text-muted">
-    <p>© 2026 TyreNation LTD (CRN: 17494520). Emergency Mobile Tyre Fitting across South West England &amp; South Wales.</p>
+  <footer class="bg-slate-deep border-t border-bordercol">
+    <div class="hazard-band h-1.5 w-full" aria-hidden="true"></div>
+    <div class="py-6 px-6 text-center text-xs text-muted">
+      <p>© 2026 TyreNation LTD (CRN: 17494520). Emergency Mobile Tyre Fitting across South West England &amp; South Wales.</p>
+    </div>
   </footer>
 
 </body>
