@@ -294,8 +294,8 @@
       }
       message += `🧭 Coordinates: ${lockedLat}, ${lockedLng}\n\n` +
                  `🗺️ Sat-Nav Routing:\n` +
-                 `• Waze: https://waze.com/ul?ll=${lockedLat},${lockedLng}&navigate=yes\n` +
-                 `• Google Maps: https://maps.google.com/?q=${lockedLat},${lockedLng}`;
+                 `• Google Maps: (https://maps.google.com/?q=${lockedLat},${lockedLng})\n` +
+                 `• Waze: (https://waze.com/ul?ll=${lockedLat},${lockedLng}&navigate=yes)`;
 
       if (channel === 'whatsapp') {
         window.location.href = `https://wa.me/${intlDispatchNumber}?text=${encodeURIComponent(message)}`;
