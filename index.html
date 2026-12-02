@@ -133,7 +133,7 @@
         "name": "What tyre sizes and brands do you carry on the van?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We carry budget, mid-range, and premium tyres (including Michelin, Continental, Pirelli, Bridgestone, and Goodyear) across wheel sizes from 13-inch to 22-inch."
+          "text": "We carry budget, mid-range, and premium tyres (Michelin, Continental, Pirelli, Bridgestone, and Goodyear) across wheel sizes from 13-inch to 22-inch."
         }
       },
       {
@@ -546,49 +546,6 @@
             </div>
           </div>
 
-          <!-- Location & Motorway Direction -->
-          <div class="grid sm:grid-cols-2 gap-4">
-            <div>
-              <div class="flex items-center justify-between mb-1.5">
-                <label id="locationLabel" class="text-sm font-semibold text-slate-200">Roadside Location / Postcode</label>
-                <button type="button" onclick="toggleHelpBox('locationHelpBox')" class="cursor-pointer inline-flex items-center gap-1 text-[11px] font-bold text-signal-bright hover:text-white bg-signal/20 hover:bg-signal/30 px-2 py-0.5 rounded-md transition-all">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
-                  <span>How to find?</span>
-                </button>
-              </div>
-
-              <input id="userLocation" class="flex h-11 w-full rounded-lg border border-bordercol bg-slate-deep px-3.5 py-2 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-signal transition-colors" required placeholder="e.g. BS1 4DJ, M4 J18-19, A4">
-
-              <div id="locationHelpBox" class="hidden mt-2.5 rounded-xl border border-signal/40 bg-slate-deep/95 p-3.5 shadow-lg">
-                <div class="flex items-center justify-between border-b border-bordercol pb-1.5 mb-2 text-xs font-bold text-signal-bright">
-                  <span>📍 Location Help</span>
-                  <span onclick="toggleHelpBox('locationHelpBox')" class="cursor-pointer text-slate-400 hover:text-white">✕</span>
-                </div>
-                <ul class="text-[12px] text-slate-300 space-y-1.5 leading-snug">
-                  <li>• <strong class="text-white">Postcode or Address:</strong> Enter your home postcode, driveway, or workplace address.</li>
-                  <li>• <strong class="text-white">Roadside Pin:</strong> For emergencies, we can also attach your exact GPS coordinates when you tap submit.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div>
-              <label class="block mb-1.5 text-sm font-semibold text-slate-200">Motorway / Dual Carriageway Direction</label>
-              <div class="relative">
-                <select id="userDirection" class="appearance-none flex h-11 w-full rounded-lg border border-bordercol bg-slate-deep px-3.5 py-2 text-sm text-white focus:outline-none focus:border-signal transition-colors pr-9">
-                  <option value="Not on a motorway / N/A">Not on a motorway / N/A</option>
-                  <option value="Northbound">Northbound</option>
-                  <option value="Southbound">Southbound</option>
-                  <option value="Eastbound">Eastbound</option>
-                  <option value="Westbound">Westbound</option>
-                  <option value="Unsure">Unsure / Need help identifying</option>
-                </select>
-                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <!-- Vehicle Reg & Number of Tyres -->
           <div class="grid sm:grid-cols-2 gap-4">
             <div>
@@ -638,6 +595,49 @@
               <p class="text-[11px] text-muted">
                 Can't see it? Leave it blank and enter your vehicle registration above.
               </p>
+            </div>
+          </div>
+
+          <!-- Location & Motorway Direction -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label id="locationLabel" class="text-sm font-semibold text-slate-200">Roadside Location / Postcode</label>
+                <button type="button" onclick="toggleHelpBox('locationHelpBox')" class="cursor-pointer inline-flex items-center gap-1 text-[11px] font-bold text-signal-bright hover:text-white bg-signal/20 hover:bg-signal/30 px-2 py-0.5 rounded-md transition-all">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
+                  <span>How to find?</span>
+                </button>
+              </div>
+
+              <input id="userLocation" class="flex h-11 w-full rounded-lg border border-bordercol bg-slate-deep px-3.5 py-2 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-signal transition-colors" required placeholder="e.g. BS1 4DJ, M4 J18-19, A4">
+
+              <div id="locationHelpBox" class="hidden mt-2.5 rounded-xl border border-signal/40 bg-slate-deep/95 p-3.5 shadow-lg">
+                <div class="flex items-center justify-between border-b border-bordercol pb-1.5 mb-2 text-xs font-bold text-signal-bright">
+                  <span>📍 Location Help</span>
+                  <span onclick="toggleHelpBox('locationHelpBox')" class="cursor-pointer text-slate-400 hover:text-white">✕</span>
+                </div>
+                <ul class="text-[12px] text-slate-300 space-y-1.5 leading-snug">
+                  <li>• <strong class="text-white">Postcode or Address:</strong> Enter your home postcode, driveway, or workplace address.</li>
+                  <li>• <strong class="text-white">Roadside Pin:</strong> For emergencies, we can also attach your exact GPS coordinates when you tap submit.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <label class="block mb-1.5 text-sm font-semibold text-slate-200">Motorway / Dual Carriageway Direction</label>
+              <div class="relative">
+                <select id="userDirection" class="appearance-none flex h-11 w-full rounded-lg border border-bordercol bg-slate-deep px-3.5 py-2 text-sm text-white focus:outline-none focus:border-signal transition-colors pr-9">
+                  <option value="Not on a motorway / N/A">Not on a motorway / N/A</option>
+                  <option value="Northbound">Northbound</option>
+                  <option value="Southbound">Southbound</option>
+                  <option value="Eastbound">Eastbound</option>
+                  <option value="Westbound">Westbound</option>
+                  <option value="Unsure">Unsure / Need help identifying</option>
+                </select>
+                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -789,7 +789,7 @@
         <div class="flex items-center gap-2">
           <p>© 2026 TyreNation LTD. All rights reserved.</p>
           <span class="text-bordercol">|</span>
-          <span class="text-[11px] font-mono opacity-60">v1.2.2</span>
+          <span class="text-[11px] font-mono opacity-60">v1.2.4</span>
         </div>
         <div class="flex items-center gap-6">
           <a href="https://instagram.com/tyrenationltd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
@@ -888,9 +888,9 @@
       const phone = document.getElementById('userPhone').value.trim();
       const reg = document.getElementById('userReg').value.toUpperCase().trim();
       const tyreCount = document.getElementById('userTyreCount').value;
-      const direction = document.getElementById('userDirection').value;
-      const location = document.getElementById('userLocation').value.trim();
       const tyre = document.getElementById('userTyre').value.trim() || 'Look up via reg';
+      const location = document.getElementById('userLocation').value.trim();
+      const direction = document.getElementById('userDirection').value;
       const note = document.getElementById('userNote').value.trim() || 'None';
 
       const btnWhatsapp = document.getElementById('btnTextWhatsapp');
@@ -915,11 +915,8 @@
                       `👤 Customer Name: ${name}\n` +
                       `📞 Phone: ${phone}\n` +
                       `🚘 Vehicle Reg: ${reg}\n` +
-                      `🛞 Tyres Needed: ${tyreCount}\n`;
-
-        if (direction && direction !== 'Not on a motorway / N/A') {
-          message += `🧭 Direction of Travel: ${direction}\n`;
-        }
+                      `🛞 Tyres Needed: ${tyreCount}\n` +
+                      `🔧 Tyre Size: ${tyre}\n`;
 
         if (currentMode === 'prebook') {
           const service = document.getElementById('userPrebookService').value;
@@ -934,21 +931,26 @@
                      `📆 Preferred Date: ${dateStr} (${slot})\n`;
         }
 
-        message += `📍 Location: ${location}\n\n`;
+        message += `📍 Location: ${location}\n`;
+
+        if (direction && direction !== 'Not on a motorway / N/A') {
+          message += `🧭 Direction of Travel: ${direction}\n`;
+        }
+
+        message += `\n`;
 
         if (lat && lng) {
           message += `🗺️ Roadside Sat-Nav Routing:\n` +
-                     `• Waze: https://waze.com/ul?ll=${lat},${lng}&navigate=yes\n` +
-                     `• Google Maps: https://maps.google.com/?q=${lat},${lng}\n\n`;
+                     `• Google Maps: (https://maps.google.com/?q=${lat},${lng})\n` +
+                     `• Waze: (https://waze.com/ul?ll=${lat},${lng}&navigate=yes)\n\n`;
         } else {
           const encodedLoc = encodeURIComponent(location);
           message += `🗺️ Sat-Nav Routing:\n` +
-                     `• Google Maps: https://maps.google.com/?q=${encodedLoc}\n` +
-                     `• Waze: https://www.waze.com/ul?q=${encodedLoc}&navigate=yes\n\n`;
+                     `• Google Maps: (https://maps.google.com/?q=${encodedLoc})\n` +
+                     `• Waze: (https://www.waze.com/ul?q=${encodedLoc}&navigate=yes)\n\n`;
         }
 
-        message += `🔧 Tyre Size: ${tyre}\n` +
-                   `📝 Note: ${note}`;
+        message += `📝 Note: ${note}`;
 
         document.getElementById('tyreContactForm').classList.add('hidden');
         document.getElementById('formSuccessMessage').classList.remove('hidden');
