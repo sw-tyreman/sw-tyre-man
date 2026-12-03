@@ -583,7 +583,7 @@
 
             <div id="tyreHelpBox" class="hidden mt-2.5 rounded-xl border border-signal/40 bg-slate-deep/95 p-3.5 shadow-lg">
               <div class="flex items-center justify-between border-b border-bordercol pb-1.5 mb-2 text-xs font-bold text-signal-bright">
-                <span>🔧 Reading Your Tyre Sidewall</span>
+                <span>Reading Your Tyre Sidewall</span>
                 <span onclick="toggleHelpBox('tyreHelpBox')" class="cursor-pointer text-slate-400 hover:text-white">✕</span>
               </div>
               <p class="text-[12px] text-slate-300 leading-relaxed">
@@ -613,7 +613,7 @@
 
               <div id="locationHelpBox" class="hidden mt-2.5 rounded-xl border border-signal/40 bg-slate-deep/95 p-3.5 shadow-lg">
                 <div class="flex items-center justify-between border-b border-bordercol pb-1.5 mb-2 text-xs font-bold text-signal-bright">
-                  <span>📍 Location Help</span>
+                  <span>Location Help</span>
                   <span onclick="toggleHelpBox('locationHelpBox')" class="cursor-pointer text-slate-400 hover:text-white">✕</span>
                 </div>
                 <ul class="text-[12px] text-slate-300 space-y-1.5 leading-snug">
@@ -789,7 +789,7 @@
         <div class="flex items-center gap-2">
           <p>© 2026 TyreNation LTD. All rights reserved.</p>
           <span class="text-bordercol">|</span>
-          <span class="text-[11px] font-mono opacity-60">v1.2.6</span>
+          <span class="text-[11px] font-mono opacity-60">v1.2.7</span>
         </div>
         <div class="flex items-center gap-6">
           <a href="https://instagram.com/tyrenationltd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
@@ -908,15 +908,15 @@
         if (btnSMS) btnSMS.textContent = 'Send via Text (SMS)';
 
         let header = currentMode === 'emergency' 
-          ? `🚨 EMERGENCY TYRE CALL-OUT (TYRE NATION | 24/7)\n\n`
-          : `📅 PRE-BOOKED MOBILE SERVICE (TYRE NATION)\n\n`;
+          ? `*EMERGENCY TYRE CALL-OUT (TYRE NATION | 24/7)*\n\n`
+          : `*PRE-BOOKED MOBILE SERVICE (TYRE NATION)*\n\n`;
 
         let message = header +
-                      `👤 Customer Name: ${name}\n` +
-                      `📞 Phone: ${phone}\n` +
-                      `🚘 Vehicle Reg: ${reg}\n` +
-                      `🔢 Tyres Needed: ${tyreCount}\n` +
-                      `🔧 Tyre Size: ${tyre}\n`;
+                      `- Customer Name: ${name}\n` +
+                      `- Phone: ${phone}\n` +
+                      `- Vehicle Reg: ${reg}\n` +
+                      `- Tyres Needed: ${tyreCount}\n` +
+                      `- Tyre Size: ${tyre}\n`;
 
         if (currentMode === 'prebook') {
           const service = document.getElementById('userPrebookService').value;
@@ -927,30 +927,30 @@
             dateStr = `${p[2]}/${p[1]}/${p[0]}`;
           }
           const slot = document.getElementById('userPrebookSlot').value;
-          message += `🛠️ Service: ${service}\n` +
-                     `📆 Preferred Date: ${dateStr} (${slot})\n`;
+          message += `- Service: ${service}\n` +
+                     `- Preferred Date: ${dateStr} (${slot})\n`;
         }
 
-        message += `📍 Location: ${location}\n`;
+        message += `- Location: ${location}\n`;
 
         if (direction && direction !== 'Not on a motorway / N/A') {
-          message += `🧭 Direction of Travel: ${direction}\n`;
+          message += `- Direction of Travel: ${direction}\n`;
         }
 
         message += `\n`;
 
         if (lat && lng) {
-          message += `🗺️ Roadside Sat-Nav Routing:\n` +
-                     `• Google Maps: (https://maps.google.com/?q=${lat},${lng})\n` +
-                     `• Waze: (https://waze.com/ul?ll=${lat},${lng}&navigate=yes)\n\n`;
+          message += `*Roadside Sat-Nav Routing:*\n` +
+                     `- Google Maps: (https://maps.google.com/?q=${lat},${lng})\n` +
+                     `- Waze: (https://waze.com/ul?ll=${lat},${lng}&navigate=yes)\n\n`;
         } else {
           const encodedLoc = encodeURIComponent(location);
-          message += `🗺️ Sat-Nav Routing:\n` +
-                     `• Google Maps: (https://maps.google.com/?q=${encodedLoc})\n` +
-                     `• Waze: (https://www.waze.com/ul?q=${encodedLoc}&navigate=yes)\n\n`;
+          message += `*Sat-Nav Routing:*\n` +
+                     `- Google Maps: (https://maps.google.com/?q=${encodedLoc})\n` +
+                     `- Waze: (https://www.waze.com/ul?q=${encodedLoc}&navigate=yes)\n\n`;
         }
 
-        message += `📝 Note: ${note}`;
+        message += `- Note: ${note}`;
 
         document.getElementById('tyreContactForm').classList.add('hidden');
         document.getElementById('formSuccessMessage').classList.remove('hidden');
